@@ -18,12 +18,12 @@ new Vue({
           favorited: false
         },
         {
-          name: "Everybody Knows",
-          artist: "Leonard Cohen",
-          cover: "https://raw.githubusercontent.com/muhammederdem/mini-player/master/img/2.jpg",
-          source: "https://raw.githubusercontent.com/muhammederdem/mini-player/master/mp3/2.mp3",
-          url: "https://www.youtube.com/watch?v=Lin-a2lTelg",
-          favorited: true
+           name: "Tum Hi Ho",
+  artist: "Arijit Singh",
+  cover: "https://your-image-link.jpg",
+  source: "https://your-audio-link.mp3",
+  url: "https://youtube.com/watch?v=example",
+  favorited: false
         },
         {
           name: "Extreme Ways",
